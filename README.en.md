@@ -1,4 +1,4 @@
-[Português](README.md) · **English**
+[Português](README.md) · **English** · [🇪🇸 Español](README.es.md)
 
 # SOC-Style Log Analysis
 
